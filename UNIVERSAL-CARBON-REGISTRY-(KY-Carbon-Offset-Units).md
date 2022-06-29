@@ -55,7 +55,7 @@ is the first registry in the world to launch the revolutionary “Burn
 environmental units to seamlessly create blockchain tokens by
 allowing the onboarding of the digital signature and the underlying
 environmental attribute to be taken on chain “live” thus enabling
-the token to be retired on the burn address of creator.</FONT></FONT></FONT></P>
+the token to be retired on the burn address of creator. UCR is a member of the UNFCCC Climate Chain Coalition that is mandated to support blockchain climate action and assist the transition and creation of digital technologies to mitigate climate impacts at sale. UCR is neither a blockchain nor a fintech company and maintains a neutral view on the creation of environmental tokens </FONT></FONT></FONT></P>
 <TABLE WIDTH=100% BORDER=1 BORDERCOLOR="#000000" CELLPADDING=4 CELLSPACING=0>
 	<COL WIDTH=76*>
 	<COL WIDTH=180*>
