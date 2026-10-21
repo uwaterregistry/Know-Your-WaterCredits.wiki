@@ -7,175 +7,144 @@
 </HEAD>
 <BODY DIR="LTR">
 <P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2>UCR
-issues credits under the <B>carbon incentive model</B> as opposed to
-the <B>carbon finance model</B> in the voluntary carbon market.  The
-voluntary carbon market enables private investors, governments,
-non-governmental organizations, and businesses to <B>voluntarily</B>
-purchase carbon offsets to offset their emissions <B>as opposed to
-European Carbon Permits</B> (called European Union Allowances-EUAs).
-The largest category of buyers comprises private firms that purchase
-carbon offsets for resale or investment.  EUAs are not backed by
-green projects and are issued by the EU regulators each month via
-auction in the primary market.  <B>Regulated EU companies are
-mandated to buy EUAs or else pay a fine to the regulator (Euro
-100+the current cost of the permit (EUA) currently in the market. The
-EUA market is not open to investors or speculators). There is no
-mandatory obligations in the voluntary markets.</B></FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2>The
-requirements set out by UCR are the same principles and methodologies
-under the UNFCCC Clean Development Mechanism Approved Methodologies
-and ISO 14064-2:2019.  </FONT></FONT></FONT>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2>All
-climate projects must comply with the UCR Standard, UCR Program
-Manual and must further be verified by an<B> independent third party
-UCR approved accredited certification body/auditor with GHG
-mitigation and carbon accounting track record</B>, to be eligible for
-registration and issuance of carbon credits. </FONT></FONT></FONT>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2>The
-Universal Carbon Registry (UCR) Standard and Platform aims to
-introduce better carbonomics with the next-generation model of mining
-voluntary non-compliance carbon credits from a wide range of green
-projects that is far more efficient, faster, cheaper, de-centralized
-in transfer and convenient for every small green project owner aiming
-to decarbonize the economy. The UCR CoUs are blockchain and NFT
-friendly.</FONT></FONT></FONT></P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2>UCR
-is the first registry in the world to launch the revolutionary “Burn
-&amp; Tokenize” option for holders of carbon, water and other
-environmental units to seamlessly create blockchain tokens by
-allowing the onboarding of the digital signature and the underlying
-environmental attribute to be taken on chain “live” thus enabling
-the token to be retired on the burn address of creator.</FONT></FONT></FONT></P>
-<TABLE WIDTH=100% BORDER=1 BORDERCOLOR="#000000" CELLPADDING=4 CELLSPACING=0>
-	<COL WIDTH=76*>
-	<COL WIDTH=180*>
-	<TR>
-		<TD WIDTH=30% BGCOLOR="#dddddd">
-			<P ALIGN=CENTER><FONT FACE="Times New Roman, serif"><FONT SIZE=3>Parameter/Voluntary
-			Carbon Market Principles</FONT></FONT></P>
-		</TD>
-		<TD WIDTH=70% BGCOLOR="#dddddd">
-			<P ALIGN=CENTER><FONT FACE="Times New Roman, serif"><FONT SIZE=3>Description</FONT></FONT></P>
-		</TD>
-	</TR>
-	<TR>
-		<TD WIDTH=30%>
-			<P ALIGN=CENTER STYLE="font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-			<FONT COLOR="#24292f"><FONT FACE="Times New Roman, serif"><FONT SIZE=2>REAL,
-			MEASURABLE AND VERIFIED</FONT></FONT></FONT></P>
-		</TD>
-		<TD WIDTH=70% VALIGN=TOP>
-			<P ALIGN=JUSTIFY STYLE="font-style: normal; font-weight: normal"><FONT COLOR="#242424"><FONT FACE="Times New Roman, serif"><FONT SIZE=2>The
-			UCR carbon credits (also called carbon offset units or CoUs),
-			represent REAL reductions, avoidance or removals of greenhouse gas
-			emissions (CO2 and CH4) that have taken place (ex-post) from green
-			or carbon reduction projects in India, which are currently active
-			and operational. </FONT></FONT></FONT>
-			</P>
-			<P ALIGN=JUSTIFY STYLE="font-style: normal; font-weight: normal"><BR>
-			</P>
-			<P ALIGN=JUSTIFY><FONT COLOR="#242424"><FONT FACE="Times New Roman, serif"><FONT SIZE=2><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Each
-			CoU </SPAN></SPAN></FONT></FONT></FONT><FONT COLOR="#242424"><FONT SIZE=2><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">represents
-			a tonne of carbon dioxide (CO2) (or equivalent) emissions reduced,
-			avoided or removed from the atmosphere, from tangible activities
-			that have actually been implemented. The reduction or removal is
-			supported by evidence from credible monitoring and reporting and
-			is verified by an independent third party GHG auditor. </SPAN></SPAN></FONT></FONT>
-			</P>
-		</TD>
-	</TR>
-	<TR>
-		<TD WIDTH=30%>
-			<P ALIGN=CENTER><FONT COLOR="#242424"><FONT SIZE=2>TRANSPARENCY
-			AND TRACEABILITY</FONT></FONT></P>
-		</TD>
-		<TD WIDTH=70% VALIGN=TOP>
-			<P ALIGN=JUSTIFY><FONT COLOR="#242424"><FONT SIZE=2>Each CoU can
-			be tracked and traced within the UCR platform on its registry from
-			issuance to retirement or when transferred or burnt and tokenized,
-			allowing for a clear and transparent chain of custody.  All non
-			confidential records are public and free to access.</FONT></FONT></P>
-		</TD>
-	</TR>
-	<TR>
-		<TD WIDTH=30%>
-			<P ALIGN=CENTER><FONT COLOR="#242424"><FONT SIZE=2>POSITIVE LIST
-			ADDITIONALITY</FONT></FONT></P>
-		</TD>
-		<TD WIDTH=70% VALIGN=TOP>
-			<P ALIGN=JUSTIFY><FONT COLOR="#242424"><FONT SIZE=2>The UCR
-			Standard allows for CoUs to be generated from a pre-approved
-			positive list of green projects that improves upon the UNFCCC CDM
-			positive list of pre-approved additional project types. Further,
-			the UCR Standard has an <B>ineligible list of project activities</B>
-			that prohibits clean coal or fossil fuel projects from entry into
-			the platform or generate CoUs. All UCR projects are <B>not
-			mandated by the Indian government or state regulator</B> and are
-			voluntary climate actions by project owners and developers. All
-			CoUs purchased allow for direct climate action.  All project
-			activities under UCR meet the “Do No Net Harm to the Environment
-			and Society Criteria” UCR guidance requirement.</FONT></FONT></P>
-			<P ALIGN=JUSTIFY><BR>
-			</P>
-		</TD>
-	</TR>
-	<TR>
-		<TD WIDTH=30%>
-			<P ALIGN=CENTER><BR>
-			</P>
-			<P ALIGN=CENTER><FONT COLOR="#242424"><FONT SIZE=2>NOT DOUBLE
-			COUNTED</FONT></FONT></P>
-			<P ALIGN=JUSTIFY><BR>
-			</P>
-		</TD>
-		<TD WIDTH=70% VALIGN=TOP>
-			<P ALIGN=JUSTIFY><FONT COLOR="#242424"><FONT SIZE=2>Only one
-			entity (company or person) can have the legal custody of the CoUs
-			and hence only one entity can retire/transfer or burn and tokenize
-			the CoUs at any given time.  Ownership is determined by the
-			physical custody of the CoUs held in the member account on the UCR
-			(buyer or seller) platform.  Each CoU has a unique identifier as
-			per the UCR nomenclature. Hence, there can be no double counting
-			or double selling of the CoUs. All project developers or
-			generators of CoUs provide an undertaking to the UCR, indicating
-			that the CoUs will not be used for any Nationally Determined
-			Contributions (NDCs) for India's climate mititgation international
-			(mandated) obligations. The undertaking is also publicly available
-			on the UCR project database-free to view and download. Using the
-			Burn and Tokenize option, both the digital signature and implied
-			avoidance or reduction tonne is also assumed to be taken “on
-			chain” thus avoiding double counting issues for blockchain token
-			developers who aim to unlock the underlying utility at a later
-			date for their clients. </FONT></FONT>
-			</P>
-		</TD>
-	</TR>
-	<TR>
-		<TD WIDTH=30%>
-			<P ALIGN=CENTER><FONT COLOR="#242424"><FONT SIZE=2>AVOIDS LEAKAGE </FONT></FONT>
-			</P>
-		</TD>
-		<TD WIDTH=70% VALIGN=TOP>
-			<P ALIGN=JUSTIFY><FONT COLOR="#242424"><FONT SIZE=2>All UCR green
-			projects reduce, avoid or remove GHG emissions within the boundary
-			of the activity and do not increase emissions elsewhere.</FONT></FONT></P>
-		</TD>
-	</TR>
-</TABLE>
-<P STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; widows: 2; orphans: 2">
-<BR>
-</P>
-<P ALIGN=JUSTIFY STYLE="margin-bottom: 0.42cm; widows: 2; orphans: 2">
-F<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">urther
-information: w</SPAN></SPAN></FONT></FONT></FONT><A HREF="http://Www.ucarbonregistry.io/">ww.ucarbonregistry.io</A></P>
-</BODY>
-</HTML>
+<FONT COLOR="#24292f"><FONT FACE="apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><FONT SIZE=2><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water credits (RoUs): what they are and how they work | Universal Water Registry</title>
+<meta name="description" content="Water credits (RoUs) are verified units of water stewardship, issued after the work is done and tracked on a public ledger from issuance to retirement.">
+<link rel="canonical" href="https://www.uwaterregistry.io/water-credits">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a water credit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A water credit (RoU) is a verified unit recording a measured amount of water conserved, recharged, recycled or reused by a real project. Each RoU has a unique serial number and is tracked on the UWR public ledger from issuance to retirement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do water credits make a company water neutral?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Water credits support replenishment and conservation work, which is water stewardship. They are not offsets and UWR does not claim that buying them makes a buyer water neutral."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can a project that started before 2014 earn credits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A project can be commissioned much earlier. Credits are issued for water outcomes from the 2014 vintage onwards, once the results are verified."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is double counting prevented?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Each credit has a unique serial number and is held by one account at a time. Only the holder can retire, transfer or tokenize it, so the same credit cannot be sold twice."
+      }
+    }
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; --bg:#ffffff; --fg:#1b2a23; --muted:#58695f; --line:#d8e2dc; --accent:#1b5e3a; --card:#f3f8f5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#101714; --fg:#e5eee8; --muted:#9bafa4; --line:#2a3a32; --accent:#6fcf97; --card:#17211c; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-padding-top:16px; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+         padding-top:env(safe-area-inset-top, 0px); padding-bottom:env(safe-area-inset-bottom, 0px); }
+  main { max-width:780px; margin:0 auto; padding:40px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+  h2 { font-size:1.35rem; margin:40px 0 10px; color:var(--accent); }
+  p { margin:0 0 14px; }
+  .lede { font-size:1.12rem; color:var(--muted); }
+  ul { padding-left:1.2em; margin:0 0 14px; }
+  li { margin-bottom:8px; }
+  a { color:var(--accent); }
+  .steps { counter-reset:s; list-style:none; padding:0; }
+  .steps li { counter-increment:s; position:relative; padding:12px 14px 12px 52px; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+  .steps li::before { content:counter(s); position:absolute; left:14px; top:12px; width:26px; height:26px; border-radius:50%;
+                      background:var(--accent); color:var(--bg); font-weight:700; text-align:center; line-height:26px; }
+  details { border-bottom:1px solid var(--line); padding:12px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:10px 0 0; color:var(--muted); }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
+  .cta a { padding:12px 18px; border:1px solid var(--accent); border-radius:8px; text-decoration:none; font-weight:600; }
+  .cta a.primary { background:var(--accent); color:var(--bg); }
+  .note { font-size:.92rem; color:var(--muted); border-top:1px solid var(--line); margin-top:40px; padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Water credits (RoUs): what they are and how they work</h1>
+  <p class="lede">A water credit is a verified unit that records a measured amount of water conserved, recharged, recycled or reused by a real project. Credits are issued after the work has been done, and every one is tracked on a public ledger from issuance to retirement.</p>
 
-Member: UN Climate Chain Coalition
+  <h2>An incentive, not just finance</h2>
+  <p>Credits used to be sold mainly to finance new projects before they existed. With prices low for the past 15 years, that is no longer the answer. UWR works the other way round: credits are issued for stewardship that has already happened, and the price gives project owners a reason to build more of it and keep it running. Rainwater harvesting, groundwater recharge and wastewater recycling with gainful reuse all earn a reward for the water they deliver.</p>
+
+  <h2>What makes a credit credible</h2>
+  <ul>
+    <li><strong>Real, measurable and verified.</strong> Credits are issued for outcomes that have already happened, at active projects. An independent, approved third-party verifier reviews the monitoring evidence before issuance.</li>
+    <li><strong>Positive-list additionality.</strong> Eligible projects come from a pre-approved positive list of water stewardship project types. A project of a listed type qualifies without a project-by-project additionality test.</li>
+    <li><strong>Transparent and traceable.</strong> Each credit can be followed from issuance to retirement or transfer. Non-confidential project records are public and free to access.</li>
+    <li><strong>Not double counted.</strong> Each credit has a unique serial number and sits in one account at a time. Only the holder can retire, transfer or tokenize it.</li>
+    <li><strong>Voluntary.</strong> Credits are bought by choice, not to meet a legal obligation.</li>
+  </ul>
+
+  <h2>Vintages and historic issuance</h2>
+  <p>A project can be commissioned well before it registers. What matters is the credit vintage. UWR issues credits for water outcomes from 2014 onwards, so an established project can earn credits for the years since 2014 once its results are verified. The vintage period is part of each credit’s serial number, so buyers can see exactly which years a credit covers.</p>
+
+  <h2>From project to retirement</h2>
+  <ol class="steps">
+    <li>A project owner registers a water stewardship project on UWR.</li>
+    <li>An approved verifier reviews it, and credits are issued with serial numbers.</li>
+    <li>The owner lists credits for sale, for example on <a href="https://uwrxpress.uwaterregistry.io/">UWR XPRESS</a>.</li>
+    <li>A buyer purchases the credits and retires them. Retirement is recorded on the UWR public ledger.</li>
+  </ol>
+  <p>Holders can instead use <strong>Burn &amp; Tokenize</strong>. This takes the credit and its underlying attribute on chain, so it exists only as a token and can no longer be held, retired or traded in the registry. The action is irreversible. UWR is neutral on which token a creator makes.</p>
+
+  <h2>Who buys water credits</h2>
+  <p>Organisations with large water footprints, such as data centers, AI companies and industrial users, and ESG-focused buyers who want a verifiable record of the water stewardship they support.</p>
+
+  <h2>Water stewardship, not offsets</h2>
+  <p>Water credits support replenishment and conservation work. They are not offsets, and buying them does not make an organisation water neutral. When you cite a credit, give the project, the verifier and the crediting period.</p>
+
+  <h2>Questions</h2>
+  <details>
+    <summary>What is a water credit?</summary>
+    <p>A verified unit (RoU) recording a measured amount of water conserved, recharged, recycled or reused by a real project, with a unique serial number and a public record from issuance to retirement.</p>
+  </details>
+  <details>
+    <summary>Do water credits make a company water neutral?</summary>
+    <p>No. They support water stewardship. UWR does not claim that buying credits makes a buyer water neutral.</p>
+  </details>
+  <details>
+    <summary>Can a project that started before 2014 earn credits?</summary>
+    <p>Yes. The project can be commissioned much earlier. Credits are issued for outcomes from the 2014 vintage onwards, once verified.</p>
+  </details>
+  <details>
+    <summary>How is double counting prevented?</summary>
+    <p>Each credit has a unique serial number and is held by one account at a time, and only the holder can retire, transfer or tokenize it.</p>
+  </details>
+
+  <div class="cta">
+    <a class="primary" href="https://uwrxpress.uwaterregistry.io/ProjectListing">Browse projects on UWR XPRESS</a>
+    <a href="https://www.uwaterregistry.io/RouListing">View registered projects</a>
+    <a href="https://www.uwaterregistry.io/Document?projectCategoryId=2">Standards and documents</a>
+  </div>
+
+  <p class="note">Figures and project status change. For current numbers, use the live registry and marketplace.</p>
+</main>
+</body>
+</html>
