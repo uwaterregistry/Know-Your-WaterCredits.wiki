@@ -2,7 +2,7 @@
 <HEAD>
 	<META HTTP-EQUIV="CONTENT-TYPE" CONTENT="text/html; charset=utf-8">
 	
-![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
+![](https://www.uwaterregistry.io/images/frontend/images/logo.svg)
 	
 </HEAD>
 <BODY DIR="LTR">
